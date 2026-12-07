@@ -207,3 +207,17 @@ details summary { cursor: pointer; color: var(--blue); font-weight: 600; font-si
   .modal { border-radius: 16px; } .mbody { padding: 16px; } .mfoot .btn { flex: 1; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+/* ---------- earn & wallet ---------- */
+.wallet-strip { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.wallet-strip small { display: block; color: var(--muted); }
+.big { font-size: 30px; font-weight: 800; letter-spacing: -.5px; }
+.earn-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; margin-top: 14px; }
+.earn-card { display: flex; flex-direction: column; gap: 10px; color: inherit; text-decoration: none; transition: transform .15s, box-shadow .15s; }
+.earn-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg, 0 10px 30px rgba(0,0,0,.12)); }
+.earn-card h3 { margin: 0; font-size: 17px; }
+.reward { display: inline-block; padding: 4px 12px; border-radius: 999px; background: var(--green-soft); color: var(--green); font-weight: 800; }
+.clip2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin: 0; }
+.pos { color: var(--green); } .neg { color: var(--red); }
+.sel { user-select: all; }
+@media (max-width: 640px) { .wallet-strip .btn { width: 100%; } .stats.three { grid-template-columns: 1fr; } }
