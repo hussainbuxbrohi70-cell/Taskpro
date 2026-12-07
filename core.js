@@ -464,7 +464,7 @@
     });
     bindForm($('#rf', card), function (d) {
       return api('POST', '/api/auth/register', { name: d.name, email: d.email, phone: d.phone, password: d.password, confirm: d.confirm }).then(function (r) {
-        S.flash = { type: 'success', msg: 'Registration successful! We sent a verification link to your email. Verify it, then log in.' };
+        S.flash = { type: 'success', msg: r.message };
         toast('Account created. Please log in.');
         go('/login');
       });
